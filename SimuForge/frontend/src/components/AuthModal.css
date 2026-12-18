@@ -1,0 +1,265 @@
+
+/* =========================================
+   SIMUFORGE AUTHENTICATION MODAL
+   ========================================= */
+
+/* Covers the dashboard with a dark transparent layer */
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background: rgba(3, 8, 18, 0.78);
+  backdrop-filter: blur(5px);
+}
+
+/* Main popup container */
+.auth-modal {
+  width: 100%;
+  max-width: 440px;
+  max-height: 90vh;
+  overflow-y: auto;
+
+  background: #101a2b;
+  border: 1px solid #344a66;
+  border-radius: 16px;
+
+  padding: 28px;
+
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+}
+
+/* Popup header */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.modal-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* SimuForge logo */
+.auth-logo {
+  width: 38px;
+  height: 38px;
+  background: #2563eb;
+  border-radius: 10px;
+
+  display: grid;
+  place-items: center;
+
+  font-size: 21px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Close button */
+.modal-close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 7px;
+
+  background: #1c2b42;
+  color: #cbd5e1;
+
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  background: #344a66;
+  color: white;
+}
+
+/* Heading */
+.modal-heading {
+  margin-bottom: 22px;
+}
+
+.modal-heading h2 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.modal-heading p {
+  color: #91a3bb;
+  font-size: 13px;
+}
+
+/* Login and registration tabs */
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+
+  background: #0b1120;
+  padding: 5px;
+  border-radius: 8px;
+
+  margin-bottom: 23px;
+}
+
+.auth-tabs button {
+  padding: 11px;
+  border: none;
+  border-radius: 6px;
+
+  background: transparent;
+  color: #91a3bb;
+
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.auth-tabs button.selected {
+  background: #1c3b68;
+  color: #8dbaff;
+}
+
+/* Input fields */
+.auth-field {
+  margin-bottom: 17px;
+}
+
+.auth-field label {
+  display: block;
+  margin-bottom: 8px;
+
+  font-size: 12px;
+  font-weight: 600;
+  color: #dbeafe;
+}
+
+.auth-field input {
+  width: 100%;
+  height: 44px;
+
+  padding: 0 12px;
+
+  background: #0b1120;
+  color: #e5edf8;
+
+  border: 1px solid #344a66;
+  border-radius: 7px;
+
+  font-size: 13px;
+  outline: none;
+}
+
+.auth-field input:focus {
+  border-color: #60a5fa;
+}
+
+.auth-field input::placeholder {
+  color: #71849d;
+}
+
+/* Personal and professional account options */
+.account-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.account-option {
+  padding: 12px;
+
+  background: #0b1120;
+  border: 1px solid #344a66;
+  border-radius: 7px;
+
+  color: #aab9cd;
+  cursor: pointer;
+}
+
+.account-option.selected {
+  background: #1c3b68;
+  border-color: #60a5fa;
+  color: white;
+}
+
+/* Forgot password */
+.forgot-password {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 17px;
+}
+
+.forgot-password button {
+  background: none;
+  border: none;
+  color: #60a5fa;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* Main authentication button */
+.auth-submit {
+  width: 100%;
+  height: 45px;
+
+  background: #2563eb;
+  border: none;
+  border-radius: 7px;
+
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  background: #3979fa;
+}
+
+/* Form feedback message */
+.auth-message {
+  margin-top: 14px;
+  padding: 11px;
+
+  background: #1c3b68;
+  color: #c4dcff;
+
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+/* Switch between login and registration */
+.auth-switch {
+  margin-top: 21px;
+  text-align: center;
+
+  color: #91a3bb;
+  font-size: 12px;
+}
+
+.auth-switch button {
+  margin-left: 5px;
+
+  background: none;
+  border: none;
+
+  color: #60a5fa;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Smaller screen support */
+@media (max-width: 480px) {
+  .auth-modal {
+    padding: 21px;
+  }
+}

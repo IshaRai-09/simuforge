@@ -1,0 +1,38 @@
+'nbackend/.venv/'nnode_modules/'n
+# Python virtual environments
+**/.venv/
+**/venv/
+**/env/
+
+# Python cache files
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Build files
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+
+.jwt_secret

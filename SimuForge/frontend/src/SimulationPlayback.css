@@ -1,0 +1,15 @@
+/* SimuForge simulation playback additions */
+.sf-sim-upgrade .sf-playback-section { margin: 22px 0; }
+.sf-playback-viewport { height: min(56vh, 520px); min-height: 320px; position: relative; overflow: hidden; border: 1px solid #24354c; border-radius: 12px; background: #09111f; }
+.sf-playback-overlay { position: absolute; left: 12px; bottom: 12px; padding: 6px 10px; border-radius: 7px; background: rgba(10,20,35,.8); color: #cbd5e1; font-size: 12px; pointer-events: none; }
+.sf-playback-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding: 12px 0; }
+.sf-playback-controls button, .sf-playback-controls select { border: 1px solid #334155; border-radius: 8px; background: #111c2e; color: inherit; padding: 8px 12px; }
+.sf-playback-controls span { color: #94a3b8; font-size: 13px; }
+.sf-timeline-slider { width: 100%; accent-color: #60a5fa; }
+.sf-diagnostics { margin-top: 22px; border: 1px solid #26364d; border-radius: 12px; padding: 12px; }
+.sf-diagnostics-toggle { width: 100%; text-align: left; padding: 10px; border: 0; background: transparent; color: inherit; font-weight: 700; cursor: pointer; }
+.sf-diagnostic-item { padding: 12px; margin: 10px 0; border-left: 3px solid #f59e0b; background: rgba(245,158,11,.07); border-radius: 8px; }
+.sf-diagnostic-item p { margin: 8px 0; }
+.sf-event-log { margin-top: 18px; }
+.sf-event-log div { display: flex; gap: 12px; padding: 8px; border-bottom: 1px solid rgba(148,163,184,.15); }
+.sf-event-log time { min-width: 70px; color: #93c5fd; font-variant-numeric: tabular-nums; }

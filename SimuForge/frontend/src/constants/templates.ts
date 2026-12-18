@@ -1,0 +1,68 @@
+import type { ProjectTemplate } from '../types/project'
+
+export const PROJECT_TEMPLATES: ProjectTemplate[] = [
+  {
+    id: 'tpl-arm',
+    name: 'Articulated Robotic Arm',
+    description: '3-joint arm with gripper for reach, clearance, and joint tests.',
+    category: 'Robotics',
+    configuration: {
+      modelType: 'Robotic Arm',
+      material: 'Aluminium',
+      length: 300,
+      width: 120,
+      height: 180,
+      jointCount: 3,
+      linkLength: 110,
+      jointAngle: 28,
+    },
+  },
+  {
+    id: 'tpl-gear',
+    name: 'Drive Gear Study',
+    description: 'Spur gear starter for mechanical packaging and collision checks.',
+    category: 'Mechanical',
+    configuration: {
+      modelType: 'Mechanical Gear',
+      material: 'Steel',
+      length: 160,
+      width: 160,
+      height: 35,
+      jointCount: 0,
+      linkLength: 0,
+      jointAngle: 0,
+    },
+  },
+  {
+    id: 'tpl-beam',
+    name: 'Structural Beam',
+    description: 'I-beam prototype for placement, mass, and stability review.',
+    category: 'Structural',
+    configuration: {
+      modelType: 'Beam',
+      material: 'Steel',
+      length: 420,
+      width: 80,
+      height: 140,
+      jointCount: 0,
+      linkLength: 0,
+      jointAngle: 0,
+    },
+  },
+  {
+    id: 'tpl-assembly',
+    name: 'Mechanical Assembly',
+    description: 'Base plate, gear, and shaft for multi-part interaction tests.',
+    category: 'Product Design',
+    configuration: {
+      modelType: 'Mechanical Assembly',
+      material: 'Aluminium',
+      length: 220,
+      width: 160,
+      height: 80,
+      jointCount: 0,
+      linkLength: 0,
+      jointAngle: 0,
+    },
+  },
+]

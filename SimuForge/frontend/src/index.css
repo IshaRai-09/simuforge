@@ -1,0 +1,86 @@
+
+/* =========================================
+   SIMUFORGE - GLOBAL STYLES
+   These styles apply across the entire app.
+   ========================================= */
+
+/* Define reusable colors and font settings */
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+
+  /* Main application colors */
+  --bg: #0b1120;
+  --sidebar-bg: #101a2b;
+  --card-bg: #121e30;
+  --border: #263951;
+
+  /* Text colors */
+  --text: #e5edf8;
+  --text-muted: #91a3bb;
+
+  /* Primary accent color */
+  --accent: #2563eb;
+
+  color: var(--text);
+  background: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make the page occupy the full browser width */
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+/* Remove the original Vite width restriction.
+   This allows our sidebar and main content
+   to sit beside each other. */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  text-align: left;
+}
+
+/* Set the main page background */
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+/* Consistent heading appearance */
+h1,
+h2,
+h3 {
+  font-family: inherit;
+  color: var(--text);
+  letter-spacing: normal;
+}
+
+/* Consistent paragraph appearance */
+p {
+  line-height: 1.5;
+}
+
+/* Consistent button font */
+button {
+  font-family: inherit;
+}
+
+/* Prevent images from overflowing containers */
+img {
+  max-width: 100%;
+}
