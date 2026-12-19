@@ -17,7 +17,6 @@ Its goal is to reduce the time, cost, and physical resources required during ear
 
 ## 🛠️ Technology Stack
 
-Update this section to reflect the technologies actually used in the project.
 
 - Frontend: React, TypeScript, Three.js
 - Backend: Python
